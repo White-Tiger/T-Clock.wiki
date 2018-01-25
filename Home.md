@@ -8,6 +8,10 @@
 
 `dde`	= Abbreviated weekday name in English.
 
+`wi`	= Numeric day of the week: 1-7 (Monday through Sunday)
+
+`wu`	= Numeric day of the week: 0-6 (Sunday through Saturday)
+
 ## Day of Month
 
 `dd`	= Numeric Day of Month (with leading 0) 
