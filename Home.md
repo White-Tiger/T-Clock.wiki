@@ -93,10 +93,9 @@
 
 `tt`	= Add AM/PM Symbol as Configured in T-Clock Time Options (can also use am/pm)
  
-#
-Other Options
+# Other Options
 
-##Swatch Internet Time a.k.a. .Beat Time
+## Swatch Internet Time a.k.a. .Beat Time
 
 `@@@`		= a decimal time concept introduced in 1998 and marketed by the Swatch corporation as an alternative, decimal measure of time. One of the goals was to simplify the way people in different time zones communicate about time, mostly by eliminating time zones altogether. Wikipedia: Swatch Internet Time
 
@@ -104,7 +103,7 @@ Other Options
 
 `@@@.@@`	= and with second decimal place
 
-##Formatting
+## Formatting
 
 \n	 = Newline Character – Inserts a line break to wrap the output as you like.
 
@@ -131,7 +130,7 @@ Od	= Ordinal Date (YYYY-DDD) - Using Local Time.
 POSIX = Posix/Unix Time is the Number of Seconds that have elapsed since the
                Unix Epoch Date: 1970-01-01 00:00:00.
 
-##System Uptime 
+## System Uptime 
 
 Sd	= Number of Days system has been running.	(Not compatible with Sa)
 
@@ -147,7 +146,7 @@ ST	= Short uptime displayed in h:mm:ss format.
 
 Note: this function uses GetTickCount() on OS versions before Vista, so any uptime over 49.7 days will (wrap to 0) be inaccurate. Vista+ supports uptime to infinity though. 
  
-##T-Clock Command Line Options
+## T-Clock Command Line Options
 
   	/exit		: Exit T-Clock 2010
   	/prop		: Open T-Clock's Properties
@@ -159,7 +158,7 @@ Note: this function uses GetTickCount() on OS versions before Vista, so any upti
   	/syncopt	: Open SNTP / synchronize options, also allows to sync now
 
 
-##T-Clock Hotkeys
+## T-Clock Hotkeys
 
 T-Clock Includes User Configurable Hotkeys to: 
 
@@ -175,7 +174,7 @@ Open Timer Watch Window.
 
 Note: Timer Watch will auto-close if it isn’t needed (has no timers being watched).
  
-##How to Use the PC Beep (.pcb) Sound Files
+## How to Use the PC Beep (.pcb) Sound Files
 
 For Those Without Sound Cards
 
